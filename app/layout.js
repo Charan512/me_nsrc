@@ -48,7 +48,7 @@ export default function RootLayout({ children }) {
     jobTitle: "AI & Full-Stack Developer",
     sameAs: [
       "https://github.com/Charan512",
-      "https://www.linkedin.com/in/sri-ram-charan/"
+      "https://linkedin.com/in/nsrcharan"
     ],
     knowsAbout: ["React", "Node.js", "FastAPI", "Flutter", "Machine Learning", "Agentic AI", "Next.js", "MongoDB", "Python"]
   };

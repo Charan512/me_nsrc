@@ -21,7 +21,7 @@ export default function Footer() {
 
         {/* Built with */}
         <div className="text-txt-dim font-mono text-sm italic text-center md:text-right">
-          Built with React, Vite, and Tailwind CSS
+          Built with Next.js, React, and Tailwind CSS
         </div>
 
       </div>
