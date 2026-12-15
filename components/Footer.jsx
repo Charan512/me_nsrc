@@ -1,5 +1,6 @@
 "use client";
 import React from 'react';
+import Link from 'next/link';
 
 export default function Footer() {
   return (
@@ -17,6 +18,7 @@ export default function Footer() {
           <a href="https://linkedin.com/in/nsrcharan" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors duration-300">LinkedIn</a>
           <a href="https://github.com/Charan512" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors duration-300">GitHub</a>
           <a href="https://www.instagram.com/me_nsrc/" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors duration-300">Instagram</a>
+          <Link href="/faq" className="hover:text-accent transition-colors duration-300">FAQ</Link>
         </div>
 
         {/* Built with */}
