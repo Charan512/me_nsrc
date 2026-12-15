@@ -1,5 +1,6 @@
 "use client";
 import React, { useState, useEffect, useRef } from 'react';
+import Link from 'next/link';
 import { projects } from '../data/projects';
 import { GiPlantSeed, GiBrain, GiPayMoney, GiTrophyCup, GiHealthNormal, GiRadarCrossSection } from 'react-icons/gi';
 import { AnimatePresence } from 'framer-motion';
@@ -134,11 +135,16 @@ export default function Projects() {
                   {/* Thematic gradient overlay */}
                   <div className={`absolute inset-0 bg-gradient-to-br ${theme.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none`} />
 
-                  {/* "View case study" hover pill */}
-                  <div className="absolute bottom-6 right-6 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-hover:translate-y-0 pointer-events-none">
-                    <span className="text-xs font-mono tracking-widest uppercase bg-white/10 backdrop-blur-md border border-white/15 rounded-full px-4 py-2 text-white/70">
-                      View case study
-                    </span>
+                  {/* "View case study" direct link */}
+                  <div className="absolute bottom-6 right-6 z-20 opacity-80 group-hover:opacity-100 transition-all duration-300">
+                    <Link
+                      href={`/projects/${project.slug}`}
+                      onClick={(e) => e.stopPropagation()}
+                      aria-label={`Read full ${project.title} case study`}
+                      className="inline-flex items-center gap-1.5 text-xs font-mono tracking-widest uppercase bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/15 rounded-full px-4 py-2 text-white/80 hover:text-white transition-colors"
+                    >
+                      Case study →
+                    </Link>
                   </div>
 
                   <div className="relative z-10 flex flex-col h-full">

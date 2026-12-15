@@ -1,4 +1,5 @@
 import "./globals.css";
+import { Inter, JetBrains_Mono } from "next/font/google";
 import Script from "next/script";
 import { ResumeModalProvider } from "@/context/ResumeModalContext";
 import ResumeModal from "@/components/ResumeModal";
@@ -7,10 +8,24 @@ import Footer from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["400", "500", "700", "800"],
+  display: "swap",
+  variable: "--font-inter",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  display: "swap",
+  variable: "--font-jetbrains-mono",
+});
+
 export const metadata = {
   metadataBase: new URL("https://nsrcharan.vercel.app"),
   title: "Sri Ram Charan Nalla | nsrcharan — AI & Full-Stack Developer",
-  description: "Portfolio of Sri Ram Charan Nalla (nsrcharan) — AI engineer, full-stack and mobile developer. Building agentic systems, LLM pipelines, and production-ready web apps.",
+  description: "Portfolio of Sri Ram Charan Nalla (nsrcharan) — AI engineer & full-stack developer building agentic workflows, LLM pipelines, and web/mobile apps.",
   keywords: "sri ram charan, Sri Ram Charan, Sri Ram Charan Nalla, nsrcharan, nsrc, AI developer, full stack developer, portfolio, LLM, FastAPI, React, Flutter",
   authors: [{ name: "Sri Ram Charan Nalla" }],
   openGraph: {
@@ -54,7 +69,7 @@ export default function RootLayout({ children }) {
   };
 
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`} suppressHydrationWarning>
       <head>
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-4VSQDV99H9" strategy="afterInteractive" />
         <Script id="google-analytics" strategy="afterInteractive">

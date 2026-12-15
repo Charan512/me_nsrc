@@ -13,12 +13,30 @@ function Divider() {
   );
 }
 
+const faqs = [
+  {
+    question: "Who is Sri Ram Charan Nalla (nsrcharan)?",
+    answer:
+      "Sri Ram Charan Nalla (nsrcharan) is an AI engineer and full-stack developer studying AI & ML at SRKR Engineering College. He builds production web applications, Flutter mobile apps, machine learning pipelines, and multi-agent LLM systems using React, Next.js, FastAPI, Node.js, and MongoDB.",
+  },
+  {
+    question: "What kind of AI and full-stack projects has Sri Ram Charan built?",
+    answer:
+      "He has shipped end-to-end systems including TalentRadar (a 5-agent AI recruiting pipeline with ChromaDB), AyuSethu (a 92-species medicinal plant traceability platform with 96.6% ML accuracy), Soul Connect (an NLP mental health assistant), SmartSpend (receipt OCR finance tracker), and Mana Hospitals.",
+  },
+  {
+    question: "Is Sri Ram Charan Nalla available for internships, freelance, or full-time roles?",
+    answer:
+      "Yes, Sri Ram Charan Nalla is open to software engineering, AI/ML engineering, and full-stack internships, freelance product builds, and full-time roles. He has prior experience as an AI Intern at Stikbook Inc., AI Training Specialist at Deccan AI, and AI/ML Intern at Shamgar Software Solutions.",
+  },
+];
+
 export default function Home() {
   // Generate structured data for projects
   const softwareAppSchema = projects.map(p => ({
     "@type": "SoftwareApplication",
     "name": p.title,
-    "description": p.description,
+    "description": p.metaDescription || p.description,
     "applicationCategory": "WebApplication",
     "url": p.demoUrl || p.github,
     "offers": {
@@ -37,11 +55,28 @@ export default function Home() {
     }))
   };
 
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map((faq) => ({
+      "@type": "Question",
+      "name": faq.question,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": faq.answer,
+      },
+    })),
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <Hero />
 
@@ -93,6 +128,27 @@ export default function Home() {
       <Experience />
       <Divider />
       <Achievements />
+      <Divider />
+
+      {/* Direct-Answer / FAQ Section for Answer Engine Optimization */}
+      <section id="faq" className="max-w-5xl mx-auto px-6 md:px-12 py-20">
+        <p className="font-mono text-accent text-xs tracking-widest uppercase mb-3">/ overview</p>
+        <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-white mb-8">
+          Quick Answers
+        </h2>
+        <div className="grid gap-6">
+          {faqs.map((faq) => (
+            <div
+              key={faq.question}
+              className="rounded-2xl border border-white/10 bg-bg2/60 p-6 backdrop-blur-md"
+            >
+              <h3 className="text-lg font-bold text-white mb-2">{faq.question}</h3>
+              <p className="text-sm md:text-base text-txt-mid leading-relaxed">{faq.answer}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       <Divider />
       <Contact />
     </>

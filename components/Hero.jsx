@@ -48,10 +48,7 @@ export default function Hero() {
       <div className="max-w-7xl w-full mx-auto flex flex-col md:grid md:grid-cols-2 gap-12 items-center relative z-[2]">
 
         {/* Text Content — clean typography with text-shadow for contrast */}
-        <motion.div
-          initial={{ opacity: 0, x: -50 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8 }}
+        <div
           className="flex flex-col gap-10 order-last md:order-first"
           style={{ textShadow: '0 2px 20px rgba(3,6,14,0.8)' }}
         >
@@ -114,13 +111,10 @@ export default function Hero() {
               View Projects
             </a>
           </div>
-        </motion.div>
+        </div>
 
         {/* ProfileCard — right column on desktop, below text on mobile */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
+        <div
           className="relative flex justify-center md:justify-end h-[380px] sm:h-[440px] md:h-[500px] w-full order-first md:order-last"
         >
           <ProfileCard
@@ -137,7 +131,7 @@ export default function Hero() {
             innerGradient={cardInnerGradient}
             onContactClick={() => window.location.href = '#contact'}
           />
-        </motion.div>
+        </div>
 
       </div>
 

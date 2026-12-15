@@ -12,6 +12,7 @@ export const projects = [
     featured: true,
     // Case study detail fields
     slug: "ayusethu",
+    metaDescription: "AyuSethu Ecosystem by Sri Ram Charan Nalla: full-stack medicinal plant traceability with React, Flutter, FastAPI ML (96.6% accuracy), and IPFS.",
     role: "Full-Stack & ML Engineer",
     overview: "An enterprise-scale, multi-platform traceability system for India's medicinal plant supply chain — from field to factory.",
     screenshots: [
@@ -56,6 +57,7 @@ export const projects = [
     demoUrl: "https://smart-spend-gold.vercel.app",
     featured: false,
     slug: "smartspend",
+    metaDescription: "SmartSpend by Sri Ram Charan Nalla: AI personal finance tracker built with Next.js, FastAPI, Tesseract receipt OCR, WebSockets, and ARIMA forecasts.",
     role: "Full-Stack Developer",
     overview: "An AI-powered personal finance tracker that lets you add expenses by typing naturally, scanning receipts, or importing CSVs — then gives you category breakdowns and spending forecasts.",
     screenshots: [
@@ -94,6 +96,7 @@ export const projects = [
     demoUrl: "https://soul-connect-one.vercel.app",
     featured: false,
     slug: "soul-connect",
+    metaDescription: "Soul Connect by Sri Ram Charan Nalla: mental health AI assistant using FastAPI, RoBERTa emotion analysis, Qwen LLM, MongoDB, and Twilio alerts.",
     role: "Full-Stack & NLP Engineer",
     overview: "A compassionate AI companion that listens, detects emotional risk, and escalates emergencies — built with production-grade NLP and a safety-first architecture.",
     screenshots: [
@@ -124,7 +127,7 @@ export const projects = [
   {
     id: 4,
     title: "Prajwalan 2K26 Platform",
-    description: "A production event platform for the Prajwalan 2K26 hackathon ecosystem. Built React/Vite modules for public pages, admin and evaluator portals, team management, synchronized 24-hour timers, live scoreboards, and an Express/MongoDB backend with JWT auth and weighted evaluation flows.",
+    description: "A production event platform for the Prajwalan 2K26 hackathon ecosystem. Built React/Vite modules for public pages, admin and judging workflows, team management, synchronized 24-hour timers, live scoreboards, and an Express/MongoDB backend with JWT auth and weighted scoring.",
     tags: ["React", "Node.js", "Express.js", "MongoDB", "Dashboard"],
     highlightTags: ["React", "Node.js"],
     year: "2026",
@@ -132,8 +135,9 @@ export const projects = [
     demoUrl: "https://prajwalan-2k26.tech",
     featured: false,
     slug: "prajwalan",
+    metaDescription: "Prajwalan 2K26 Platform by Sri Ram Charan Nalla: production hackathon management system with React, Node.js, MongoDB, timers, and live scoring.",
     role: "Full-Stack Developer",
-    overview: "A fully operational event management platform built for a national-level college hackathon — handling team registration, real-time scoring, and a multi-tier evaluator system.",
+    overview: "A fully operational event management suite built for a national-level college hackathon — handling registrations, real-time leaderboards, and a multi-tier judging workflow.",
     screenshots: [
       "/screenshots/p1.png",
       "/screenshots/p2.png",
@@ -153,15 +157,15 @@ export const projects = [
       { title: "Tailwind CSS", icon: "SiTailwindcss" },
     ],
     keyFeatures: [
-      "Public landing pages, team registration, and event info portals",
-      "Admin portal for managing teams, round progression, and event state",
-      "Evaluator portal with weighted scoring — Staff and Student evaluators have different score weights",
+      "Public landing pages, participant registration, and schedule views",
+      "Admin dashboard for managing squads, round progression, and event state",
+      "Judging interface with weighted rubrics — Staff and Student judges have distinct score weights",
       "Synchronized 24-hour countdown timers across all connected clients",
       "Live scoreboard with real-time ranking updates",
-      "JWT auth protecting admin and evaluator routes with role-based access",
+      "JWT auth protecting admin and judging routes with role-based access",
     ],
-    architectureNotes: "Monorepo structure with separate React/Vite apps for public, admin, and evaluator portals — each with its own routing and auth flow. Express/MongoDB backend uses middleware chains for role validation. Timer state is managed server-side and broadcast via polling to maintain sync across clients.",
-    outcome: "Used in the actual Prajwalan 2K26 hackathon event. Handled concurrent multi-team registrations and live scoring without downtime.",
+    architectureNotes: "Monorepo structure with separate React/Vite frontends for public, admin, and judging views — each with its own routing and auth flow. The Express/MongoDB backend uses middleware chains for role validation, while timer state is managed server-side and broadcast via polling to maintain sync across clients.",
+    outcome: "Used live during the 2026 national hackathon, handling concurrent multi-squad registrations and real-time judging without downtime.",
   },
   {
     id: 5,
@@ -174,6 +178,7 @@ export const projects = [
     apkUrl: "https://github.com/Charan512/ManaHospitalUI/releases/download/v1.0.0/Mana.Hospital.apk",
     featured: true,
     slug: "mana-hospitals",
+    metaDescription: "Mana Hospitals App by Sri Ram Charan Nalla: Flutter & Node.js hospital booking app with Firebase OTP, atomic writes, and IST walk-in time gates.",
     role: "Mobile & Backend Developer",
     overview: "A production-grade Flutter app for hospital appointment management — with real booking logic, caretaker rules, and IST-based time gates baked into the system.",
     screenshots: [
@@ -215,6 +220,7 @@ export const projects = [
     demoUrl: "https://talent-hunt-sigma.vercel.app",
     featured: true,
     slug: "talent-radar",
+    metaDescription: "TalentRadar AI Agent by Sri Ram Charan Nalla: 5-agent recruiting pipeline with FastAPI, Next.js, ChromaDB semantic search, and SSE streaming.",
     role: "AI Systems Engineer",
     overview: "A multi-agent AI system that autonomously scouts, screens, and ranks candidates from a resume pool — given nothing more than a job description.",
     screenshots: [

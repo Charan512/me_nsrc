@@ -15,12 +15,14 @@ export async function generateMetadata({ params }) {
   const project = projects.find((p) => p.slug === slug);
   if (!project) return {};
 
+  const metaDesc = project.metaDescription || project.description;
+
   return {
     title: `${project.title} | Sri Ram Charan Nalla`,
-    description: project.description,
+    description: metaDesc,
     openGraph: {
       title: project.title,
-      description: project.description,
+      description: metaDesc,
       images: [project.screenshots?.[0] || "/api/og"],
     },
     alternates: {
@@ -128,6 +130,34 @@ export default async function ProjectPage({ params }) {
                 <p className="text-txt-mid leading-relaxed">{project.outcome}</p>
               </div>
             )}
+          </div>
+        </div>
+
+        {/* Related Projects — within-category internal linking */}
+        <div className="mt-20 pt-12 border-t border-white/10">
+          <div className="flex items-center justify-between mb-6">
+            <h2 className="text-2xl font-bold">More Case Studies</h2>
+            <Link href="/#projects" className="text-sm font-mono text-accent hover:underline">
+              All Projects →
+            </Link>
+          </div>
+          <div className="grid sm:grid-cols-3 gap-4">
+            {projects
+              .filter((p) => p.slug !== project.slug)
+              .slice(0, 3)
+              .map((related) => (
+                <Link
+                  key={related.slug}
+                  href={`/projects/${related.slug}`}
+                  className="rounded-2xl border border-white/10 bg-bg2/60 p-5 hover:border-accent/40 transition-colors group"
+                >
+                  <span className="text-xs font-mono text-txt-dim">{related.year}</span>
+                  <h3 className="text-base font-bold text-white group-hover:text-accent transition-colors mt-1 mb-2">
+                    {related.title}
+                  </h3>
+                  <p className="text-xs text-txt-mid line-clamp-2">{related.role}</p>
+                </Link>
+              ))}
           </div>
         </div>
       </div>
