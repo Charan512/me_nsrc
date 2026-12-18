@@ -15,13 +15,14 @@ export async function generateMetadata({ params }) {
   const project = projects.find((p) => p.slug === slug);
   if (!project) return {};
 
+  const metaTitle = project.seoTitle || project.title;
   const metaDesc = project.metaDescription || project.description;
 
   return {
-    title: `${project.title} | Sri Ram Charan Nalla`,
+    title: `${metaTitle} | Sri Ram Charan Nalla`,
     description: metaDesc,
     openGraph: {
-      title: project.title,
+      title: metaTitle,
       description: metaDesc,
       images: [project.screenshots?.[0] || "/api/og"],
     },
@@ -64,7 +65,9 @@ export default async function ProjectPage({ params }) {
           Back to Portfolio
         </Link>
         
-        <h1 className="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">{project.title}</h1>
+        <h1 className="text-3xl md:text-5xl font-extrabold mb-6 tracking-tight leading-tight">
+          {project.h1Title || project.title}
+        </h1>
         <p className="text-xl md:text-2xl text-txt-mid leading-relaxed font-medium mb-8">
           {project.overview || project.description}
         </p>
