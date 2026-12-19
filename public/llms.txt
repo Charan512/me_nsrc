@@ -1,0 +1,29 @@
+# Sri Ram Charan Nalla (nsrcharan)
+
+> AI Engineer, Full-Stack Developer, and Mobile Developer building agentic AI systems, LLM pipelines, and production web & mobile applications.
+
+## Overview
+- Website: https://nsrcharan.vercel.app
+- FAQ: https://nsrcharan.vercel.app/faq
+- GitHub: https://github.com/Charan512
+- LinkedIn: https://linkedin.com/in/nsrcharan
+- Email: nvsk72@gmail.com
+- Education: B.Tech in AI & ML at SRKR Engineering College (CGPA 8.71)
+
+## Core Skills
+- **AI & ML:** Agentic AI, LLMs, NLP (RoBERTa, TF-IDF), Computer Vision (EfficientNetV2B3, TensorFlow, Scikit-Learn), ChromaDB, RAG
+- **Backend & APIs:** FastAPI, Node.js, Express.js, Python, SQLAlchemy, PostgreSQL, MongoDB, Socket.io, SSE
+- **Frontend & Mobile:** React, Next.js, Tailwind CSS, Flutter, Dart, React Native
+
+## Experience
+- **AI Intern — Stikbook Inc.** (May 2026 – July 2026, Remote): Built scalable scikit-learn/TensorFlow training loops cutting experimentation time by 92.23%; automated n8n data pipelines for 2,000+ records.
+- **AI Training Specialist — Deccan AI** (April 2026 – Present, Freelance): Evaluated and refined LLMs via human-in-the-loop workflows; 2nd place among 500+ developers at The Catalyst Hackathon.
+- **AI/ML Engineer Intern — Shamgar Software Solutions** (Oct 2025 – Feb 2026, Remote): Built a Random Forest yield predictor (97.6% R²) and Gradio app on 19.6K+ records; improved EEG signal classifier validation accuracy to 78.24%.
+
+## Featured Case Studies
+- [TalentRadar AI Agent](https://nsrcharan.vercel.app/projects/talent-radar): 5-agent AI recruiting pipeline with FastAPI, Next.js, ChromaDB semantic search, and SSE streaming.
+- [AyuSethu Ecosystem](https://nsrcharan.vercel.app/projects/ayusethu): Full-stack medicinal plant traceability platform with React, Flutter, Node.js, IPFS, and a FastAPI ML service (96.6% accuracy across 92 species).
+- [Soul Connect](https://nsrcharan.vercel.app/projects/soul-connect): Mental health AI assistant using FastAPI, RoBERTa sentiment/emotion models, Qwen LLM, MongoDB, and Twilio alerts.
+- [SmartSpend](https://nsrcharan.vercel.app/projects/smartspend): Next.js and FastAPI personal finance tracker with Tesseract receipt OCR, WebSockets, and ARIMA spending forecasts.
+- [Mana Hospitals App](https://nsrcharan.vercel.app/projects/mana-hospitals): Flutter and Node.js hospital appointment app with Firebase OTP, atomic writes, and IST walk-in time gates.
+- [Prajwalan 2K26 Platform](https://nsrcharan.vercel.app/projects/prajwalan): Production hackathon management platform built with React, Node.js, Express.js, and MongoDB.

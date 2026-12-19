@@ -56,16 +56,39 @@ export const metadata = {
 export default function RootLayout({ children }) {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Person",
-    name: "Sri Ram Charan Nalla",
-    alternateName: "nsrcharan",
-    url: "https://nsrcharan.vercel.app",
-    jobTitle: "AI & Full-Stack Developer",
-    sameAs: [
-      "https://github.com/Charan512",
-      "https://linkedin.com/in/nsrcharan"
-    ],
-    knowsAbout: ["React", "Node.js", "FastAPI", "Flutter", "Machine Learning", "Agentic AI", "Next.js", "MongoDB", "Python"]
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://nsrcharan.vercel.app/#person",
+        name: "Sri Ram Charan Nalla",
+        alternateName: "nsrcharan",
+        url: "https://nsrcharan.vercel.app",
+        jobTitle: "AI & Full-Stack Developer",
+        sameAs: [
+          "https://github.com/Charan512",
+          "https://linkedin.com/in/nsrcharan"
+        ],
+        knowsAbout: ["React", "Node.js", "FastAPI", "Flutter", "Machine Learning", "Agentic AI", "Next.js", "MongoDB", "Python"]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://nsrcharan.vercel.app/#organization",
+        name: "nsrcharan",
+        url: "https://nsrcharan.vercel.app",
+        founder: { "@id": "https://nsrcharan.vercel.app/#person" },
+        sameAs: [
+          "https://github.com/Charan512",
+          "https://linkedin.com/in/nsrcharan"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://nsrcharan.vercel.app/#website",
+        name: "Sri Ram Charan Nalla | nsrcharan",
+        url: "https://nsrcharan.vercel.app",
+        publisher: { "@id": "https://nsrcharan.vercel.app/#organization" }
+      }
+    ]
   };
 
   return (
